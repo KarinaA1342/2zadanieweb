@@ -1,5 +1,5 @@
 <?php
-// Массив с секциями конференции
+// массив с секциями конференции
 $sections = [
     'Веб-технологии',
     'Базы данных',
@@ -8,7 +8,7 @@ $sections = [
     'Мобильная разработка'
 ];
 
-// Обработка формы
+// обработка формы
 $submitted = false;
 $errors = [];
 $formData = [
@@ -21,7 +21,7 @@ $formData = [
 ];
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-    // Получение данных из формы
+    // получение данных из формы
     $formData['name'] = trim($_POST['name'] ?? '');
     $formData['email'] = trim($_POST['email'] ?? '');
     $formData['phone'] = trim($_POST['phone'] ?? '');
@@ -48,7 +48,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $errors['section'] = 'Выберите секцию';
     }
     
-    // Если ошибок нет, форма считается успешно отправленной
+    // если ошибок нет, форма считается успешно отправленной
     if (empty($errors)) {
         $submitted = true;
     }
